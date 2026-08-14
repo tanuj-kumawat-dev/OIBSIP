@@ -1,0 +1,2 @@
+# No external pip dependencies required.
+# Uses built-in Python packages: socket, threading, sqlite3, tkinter, json.
